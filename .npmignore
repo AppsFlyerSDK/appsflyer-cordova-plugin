@@ -21,3 +21,8 @@ scripts/verify-bundle-shape.mjs
 ios-tests/
 android-tests/
 Makefile
+
+# Internal agent tooling and docs (not shipped)
+internal-docs/
+templates/
+CLAUDE.md

@@ -39,3 +39,5 @@ dist-types/
 .reviews/
 
 ios-tests/.derivedData/
+# AI delivery workflow: /af-quiz-me output
+output.af-quiz-me/
